@@ -31,6 +31,16 @@ const x = (x, y) => x * y;
 
 ### EJS
 
+EJS is een eenvoudige templating-engine waarmee je HTML markup kunt genereren met gewoon JavaScript. Je hoeft dmv EJS geen hele nieuwe taal te leren, het is gewoon JavaScript.
+
+Het voorbeeld hieronder geeft meer duidelijkheid over de werking van EJS:
+
+```
+<% if (user) { %>
+  <h2><%= user.name %></h2>
+<% } %>
+```
+
 ### SASS
 
 ### Mongoose
@@ -42,3 +52,4 @@ const x = (x, y) => x * y;
 ### Bronnen
 
 Wikipedia contributors. (2021, 16 maart). ECMAScript. Wikipedia. https://en.wikipedia.org/wiki/ECMAScript
+W3schools. (z.d.). JavaScript ES6. w3schools.com. Geraadpleegd op 17 maart 2021, van https://www.w3schools.com/js/js_es6.asp
