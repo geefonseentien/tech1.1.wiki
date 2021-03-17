@@ -51,10 +51,18 @@ Voor meer informatie zie [SASS](https://github.com/geefonseentien/tech1.1/wiki/S
 
 ### Node/Express
 
+Express.js, of simpelweg Express, is een back-end framework voor Node.js. Het is ontworpen voor het bouwen van webapplicaties en API's. Het wordt ook wel de standaard framework voor Node.js genoemd.
+
 ### Nodemon
+
+Nodemon is een tool die helpt bij het ontwikkelen van op node.js gebaseerde applicaties door de node-applicatie automatisch opnieuw te starten wanneer bestandswijzigingen in de directory worden gedetecteerd.
+
+Om nodemon te gebruiken, vervang je het woord node in de terminal bij het uitvoeren van uw script.
 
 ### Bronnen
 
 Wikipedia contributors. (2021, 16 maart). ECMAScript. Wikipedia. https://en.wikipedia.org/wiki/ECMAScript
 W3schools. (z.d.). JavaScript ES6. w3schools.com. Geraadpleegd op 17 maart 2021, van https://www.w3schools.com/js/js_es6.asp
 ejs. (z.d.). EJS -- Embedded JavaScript templates. ejs.co. Geraadpleegd op 17 maart 2021, van https://ejs.co/
+Wikipedia contributors. (2021b, maart 17). Express.js. Wikipedia. https://en.wikipedia.org/wiki/Express.js
+expressjs. (z.d.). Express - Node.js web application framework. expressjs.com. Geraadpleegd op 17 maart 2021, van https://expressjs.com/
