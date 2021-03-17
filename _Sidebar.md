@@ -5,7 +5,7 @@
 
 ## Jelle
 
-- [Hash]()
+- [Hashing](https://github.com/geefonseentien/tech1.1/wiki/Hashing)
 
 ## Christiaan
 
