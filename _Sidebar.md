@@ -9,15 +9,15 @@
 
 ## Christiaan
 
-- [Mailing]()
+- [Mailing](https://github.com/geefonseentien/tech1.1/wiki/Mail)
 
 ## Zara
 
-- [SASS]()
+- [SASS](https://github.com/geefonseentien/tech1.1/wiki/SASS)
 
 ## Sam
 
-- [Routing]()
+- [Routing](https://github.com/geefonseentien/tech1.1/wiki/Routing)
 
 ## Lotte
 
