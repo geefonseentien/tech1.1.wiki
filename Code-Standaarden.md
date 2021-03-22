@@ -47,7 +47,31 @@ Voor dit project maken we gebruik van SASS / SCSS oftewel syntactically awesome 
 
 Voor meer informatie zie [SASS](https://github.com/geefonseentien/tech1.1/wiki/SASS).
 
-### Mongoose
+### MongoDB
+
+Voor dit project maken we gebruik van de NoSQL database MongoDB. MongoDB maakt gebruik van JSON achtige documenten, hieronder zie je een voorbeeld.
+
+```
+{
+  $jsonSchema: {
+     required: [ "name", "major", "gpa", "address" ],
+     properties: {
+        name: {
+           bsonType: "string",
+           description: "must be a string and is required"
+        },
+        address: {
+           bsonType: "object",
+           required: [ "zipcode" ],
+           properties: {
+               "street": { bsonType: "string" },
+               "zipcode": { bsonType: "string" }
+           }
+        }
+     }
+  }
+}
+```
 
 ### Node/Express
 
