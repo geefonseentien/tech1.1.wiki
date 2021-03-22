@@ -86,7 +86,13 @@ Om nodemon te gebruiken, vervang je het woord node in de terminal bij het uitvoe
 ### Bronnen
 
 Wikipedia contributors. (2021, 16 maart). ECMAScript. Wikipedia. https://en.wikipedia.org/wiki/ECMAScript
+
 W3schools. (z.d.). JavaScript ES6. w3schools.com. Geraadpleegd op 17 maart 2021, van https://www.w3schools.com/js/js_es6.asp
+
 ejs. (z.d.). EJS -- Embedded JavaScript templates. ejs.co. Geraadpleegd op 17 maart 2021, van https://ejs.co/
+
 Wikipedia contributors. (2021b, maart 17). Express.js. Wikipedia. https://en.wikipedia.org/wiki/Express.js
+
 expressjs. (z.d.). Express - Node.js web application framework. expressjs.com. Geraadpleegd op 17 maart 2021, van https://expressjs.com/
+
+MongoDB. (z.d.). $jsonSchema — MongoDB Manual. MongoDB.com. Geraadpleegd op 22 maart 2021, van https://docs.mongodb.com/manual/reference/operator/query/jsonSchema/
