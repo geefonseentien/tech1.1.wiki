@@ -6,6 +6,8 @@
 ## Jelle
 
 - [Hashing](https://github.com/geefonseentien/tech1.1/wiki/Hashing)
+- [Image uploader](https://github.com/geefonseentien/tech1.1/wiki/Image-uploader)
+- [Authentication](https://github.com/geefonseentien/tech1.1/wiki/Authentication)
 
 ## Christiaan
 
