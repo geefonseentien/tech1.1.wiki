@@ -19,7 +19,7 @@
 
 ## Sam
 
-- [MVC](https://github.com/geefonseentien/tech1.1/wiki/Routing)
+- [MVC ](https://github.com/geefonseentien/tech1.1/wiki/MVC)
 
 ## Lotte
 
