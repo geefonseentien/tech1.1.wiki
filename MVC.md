@@ -8,6 +8,8 @@ De controller zorgt er in principe voor dat alles werkt. De controller ontvangt 
 
 ![](https://github.com/samclarkb/Blok-Tech-/blob/main/public/images/Schermafbeelding%202021-03-23%20om%2011.18.29.png)
 
+### Hoe heb ik dit toegepast in onze code?
+
 ### Bronnen:
 Traversy media. (2018, 26 april). What is MVC? Simple Explanation [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=pCvZtjoRq1I
 
