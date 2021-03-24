@@ -8,7 +8,7 @@ De controller zorgt er in principe voor dat alles werkt. De controller ontvangt 
 ![](https://github.com/samclarkb/Blok-Tech-/blob/main/public/images/Schermafbeelding%202021-03-23%20om%2011.18.29.png)
 
 ### Hoe heb ik dit toegepast in onze code?
-En nu denk je misschien, Hoe breng ik MVC nou in de praktijk? Dit doe je door een bepaalde mappenstructuur aan te maken. Alles wat de gebruiker te zien krijgt stop je in een map genaamd 'views', de zogenaamde logica van de app stop je in de 'controller' map en de 
+En nu denk je misschien, Hoe breng ik MVC nou in de praktijk? Dit doe je door een bepaalde mappenstructuur aan te maken. Alles wat te maken heeft met wat de gebruiker te zien krijgt stop je in een map genaamd 'views', de zogenaamde logica van de app stop je in de 'controller' map en in de 'models' map stop je alles rondom de verbinding met de database.
 
 ### Bronnen:
 Traversy media. (2018, 26 april). What is MVC? Simple Explanation [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=pCvZtjoRq1I
