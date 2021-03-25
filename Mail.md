@@ -49,7 +49,7 @@ transporter.sendMail(emailStructure)
 ```
 
 ## Hoe gebruiken wij Nodemailer?
-Voor de transporter gebruiken wij de google gmail API. (googleapis)
+Voor de transporter gebruiken wij de google gmail API. [googleapis](https://www.npmjs.com/package/googleapis)
 
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
