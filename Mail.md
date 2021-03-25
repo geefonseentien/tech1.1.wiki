@@ -97,3 +97,6 @@ let result = await transport.sendMail(mailOptions)
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
 https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
+<br>
+**Nodemailer** NODEMAILER. (z.d.) Nodemailer.
+https://nodemailer.com/about/
