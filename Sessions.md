@@ -18,8 +18,32 @@ router.use(
 }),
 )
 ```
+Er zijn verschillende keys die mee worden gegeven:
+- **secret:** de secret is een key die als het ware gebruikt wordt voor het versleutelen van de cookies die ingesteld zijn voor de applicatie om de sessie status dan in stand te houden. Met de secret key kan je voorkomen dat een willekeurig persoon zich als administrator kan voordoen en daarmee dan toegang zou krijgen tot je applicatie als beheerder.
+- **name:** De sessie naam verwijst naar de naam van de sessie, die dan weer gebruikt in de cookies.
+- resave:
+- **saveUnitialized:** wanneer saveUnitialized op false wordt gezet wordt voorkomen dat er lege session objecten in de session 'store' worden opgeslagen. Hiermee voorkom je dus dat er een hoop onnodige data wordt opgeslagen.
+
+```js
+const redirectToLogin = (req, res, next) => {
+    if(!req.session.userID) {
+        res.redirect('/login')
+    } else {
+        next()
+    }
+}
+
+const redirectToLike = (req, res, next) => {
+    if(req.session.userID) {
+        res.redirect('/dashboard')
+    } else {
+        next()
+    }
+}
+```
 
 **Bronnen:**
 * https://codeforgeek.com/manage-session-using-node-js-express-4/
 * https://github.com/expressjs/session
 * https://stormpath.com/blog/everything-you-ever-wanted-to-know-about-node-dot-js-sessions
+* https://martinfowler.com/articles/session-secret.html
