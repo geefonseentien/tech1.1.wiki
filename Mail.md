@@ -2,8 +2,11 @@ Wat het is?
 wat doet het?
 Hoe je het toegepast?
 
-## Wat is Nodemailer?
-Closure is een Javascript feature waarbij geneste functies de variabele van de parent functie onthoud. Wanneer er vanuit de geneste functie een parent variabele word opgevraagd. hij heeft hier toegang tot, ook al bestaat de variabele niet meer in de parent functie. De geneste functie slaat dus de variabele van de parent op ookal is de functie niet meer actief.
+## Email modules
+Voor Nodejs zijn er verschillende modules te downloaden waarmee je e-mails kan verzenden. De meeste bekende is Nodemailer met wel 1 miljoen downloads per week. Minder bekende en gebruikte modules zijn Sendmail, Postmark, Imap en Emailjs. Deze hebben rond 30 tot 80 duizend downloads per week. Deze modules geven de mogelijkheid om met Nodejs alleen een email te verzenden vanaf je eigen server.
+
+## Wat gebruiken wij?
+Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde module is van allemaal. 
 <br>
 <br>
 <br>
@@ -31,8 +34,8 @@ X(); //Output: 30
 ```
 
 ## Bronnen
-**WebDevSimplified.** Learn Closures In 7 Minutes. (2019, 3 dec). [Video]. YouTube.
-https://www.youtube.com/watch?v=3a0I8ICR1Vg&ab_channel=WebDevSimplified
+**Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
+https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
 <br>
 **Prashant Ram.** (2018, 16 jan). A simple guide to help you understand closures in JavaScript. Medium.
 https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
