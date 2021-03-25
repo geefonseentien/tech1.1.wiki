@@ -3,12 +3,14 @@ Voor Nodejs zijn er verschillende modules te downloaden waarmee je e-mails kan v
 <br>
 <br>
 <br>
+
 ## Wat Gebruiken Wij?
 <img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
 Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde module is van allemaal. Met wel 1 miljoen downloads per week, veel informatie en erg gebruiksvriendelijk is dit de beste optie. 
 <br>
 <br>
 <br>
+
 ## Hoe Werkt Nodemailer?
 ### Transporter
 Allereerst ga je een transporter aanmaken. Een transporter is eigenlijk het email account waarmee je de email vanaf gaat sturen. In het voorbeeld hieronder is Ethereal de email transporter.
@@ -44,6 +46,7 @@ transporter.sendMail(emailStructure)
 <br>
 <br>
 <br>
+
 ## Hoe gebruiken wij Nodemailer?
 Voor de transporter gebruiken wij de google gmail API. Hiervoor hebben wij een extra module nodig [googleapis](https://www.npmjs.com/package/googleapis).
 Allereerst moet je je eigen google api keys en token als variabelen opslaan om te gebruiken in je oAuth2 authenticatie. De oAuth2 verifieerd je google account en maakt mogelijk om bijvoorbeeld een accestoken te genereren. 
@@ -93,6 +96,7 @@ let result = await transport.sendMail(mailOptions)
 <br>
 <br>
 <br>
+
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
 https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
