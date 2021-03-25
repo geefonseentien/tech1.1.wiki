@@ -64,6 +64,7 @@ const oAuth2Client = new google.auth.OAuth2(clientId, clientSecret, redirectUrl)
 oAuth2Client.setCredentials({refresh_token: refreshToken})
 ```
 ### Transporter
+Daarna genereren wij een accestoken via de oAuth2Client en maken wij een transporter aan met daarin de gmail api credenties.
 ```js
 let accessToken = await oAuth2Client.getAccessToken()
 
@@ -80,6 +81,7 @@ let transport = nodemailer.createTransport({
 })            
 ```
 ### Email Structuur
+In onze app worden de variabelen **fromMail**, **toMail** & **personalMsg** uit de router.post gehaald.
 ```js
 let mailOptions = {
    form: fromMail,
@@ -91,6 +93,7 @@ let mailOptions = {
 ```
 
 ### Email Verzenden
+als laatst verzenden wij de **mailOptions** via de onze transporter, in dit geval de gmail api transporter. 
 ```js
 let result = await transport.sendMail(mailOptions)
 ```
