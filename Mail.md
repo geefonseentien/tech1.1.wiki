@@ -19,17 +19,15 @@ Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde 
 Hieronder is een voorbeeld te zien.
 
 ```js
-const transport = nodemailer.createTransport({
-   service: 'gmail',
-   auth: {
-      type: 'OAuth2',
-      user: 'supahkeil.dating@gmail.com',
-      clientId: clientId,
-      clientSecret: clientSecret,
-      refreshToken: refreshToken,
-      accessToken: accessToken
-   }
-})
+let transporter = nodemailer.createTransport({
+    host: "smtp.ethereal.email",
+    port: 587,
+    secure: false, // true for 465, false for other ports
+    auth: {
+      user: testAccount.user, // generated ethereal user
+      pass: testAccount.pass, // generated ethereal password
+    },
+});
 ```
 
 ## Bronnen
