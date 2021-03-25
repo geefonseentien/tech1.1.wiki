@@ -50,11 +50,12 @@ transporter.sendMail(emailStructure)
 
 ## Hoe gebruiken wij Nodemailer?
 Voor de transporter gebruiken wij de google gmail API. Hiervoor hebben wij een extra module nodig [googleapis](https://www.npmjs.com/package/googleapis).
+Allereerst moet je je eigen google api keys en token als variabelen opslaan om te gebruiken in je oAuth2 authenticatie. De oAuth2 verifieerd je google account en maakt mogelijk om bijvoorbeeld een accestoken te genereren. 
 ```js
 //google api keys en tokens
 const clientId = JOUW_GOOGLE_CLIENT_ID
 const clientSecret = JOUW_GOOGLE_CLIENT_SECRET
-const redirectUrl = https://developers.google.com/oauthplayground
+const redirectUrl = 'https://developers.google.com/oauthplayground'
 const refreshToken = JOUW_GOOGLE_REFRESH_TOKEN
 
 //oauth2 authenticatie
