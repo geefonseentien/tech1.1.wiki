@@ -16,18 +16,18 @@ Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde 
 <br>
 <br>
 ## Hoe werkt Nodemailer?
-Hieronder is een voorbeeld te zien.
+Allereerst ga je een transporter aanmaken. Een transporter is eigenlijk het email account waarmee je de email vanaf gaat sturen. In het voorbeeld hieronder is Ethereal de email transporter.
 
 ```js
 let transporter = nodemailer.createTransport({
     host: "smtp.ethereal.email",
     port: 587,
-    secure: false, // true for 465, false for other ports
+    secure: false,
     auth: {
-      user: testAccount.user, // generated ethereal user
-      pass: testAccount.pass, // generated ethereal password
-    },
-});
+      user: testAccount.user,
+      pass: testAccount.pass,
+    }
+})
 ```
 
 ## Bronnen
