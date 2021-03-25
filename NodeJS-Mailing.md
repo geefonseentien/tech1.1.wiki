@@ -47,7 +47,6 @@ transporter.sendMail(emailStructure)
 ```
 <br>
 <br>
-<br>
 
 ## Hoe gebruiken wij Nodemailer?
 Voor de transporter gebruiken wij de google gmail API. Hiervoor hebben wij een extra module nodig [googleapis](https://www.npmjs.com/package/googleapis).
@@ -95,7 +94,6 @@ let mailOptions = {
 ```js
 let result = await transport.sendMail(mailOptions)
 ```
-<br>
 <br>
 <br>
 
