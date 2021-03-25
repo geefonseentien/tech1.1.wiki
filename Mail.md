@@ -6,8 +6,9 @@ Hoe je het toegepast?
 Voor Nodejs zijn er verschillende modules te downloaden waarmee je e-mails kan verzenden. De meeste bekende is Nodemailer met wel 1 miljoen downloads per week. Minder bekende en gebruikte modules zijn Sendmail, Postmark, Imap en Emailjs. Deze hebben rond 30 tot 80 duizend downloads per week. Deze modules geven de mogelijkheid om met Nodejs alleen een email te verzenden vanaf je eigen server.
 <br>
 <br>
-<img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
 <br>
+<br>
+<img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
 ## Wat gebruiken wij?
 
 Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde module is van allemaal. 
