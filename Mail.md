@@ -2,20 +2,20 @@ Wat het is?
 wat doet het?
 Hoe je het toegepast?
 
-## Email modules
+## Email Modules
 Voor Nodejs zijn er verschillende modules te downloaden waarmee je e-mails kan verzenden. De meeste bekende is Nodemailer met wel 1 miljoen downloads per week. Minder bekende en gebruikte modules zijn Sendmail, Postmark, Imap en Emailjs. Deze hebben rond 30 tot 80 duizend downloads per week. Deze modules geven de mogelijkheid om met Nodejs alleen een email te verzenden vanaf je eigen server.
 <br>
 <br>
 <br>
 <br>
 <img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
-## Wat gebruiken wij?
+## Wat Gebruiken Wij?
 Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde module is van allemaal. Met wel 1 miljoen downloads per week, veel informatie en erg gebruiksvriendelijk is dit de beste optie. 
 <br>
 <br>
 <br>
 <br>
-## Hoe werkt Nodemailer?
+## Hoe Werkt Nodemailer?
 ### Transporter
 Allereerst ga je een transporter aanmaken. Een transporter is eigenlijk het email account waarmee je de email vanaf gaat sturen. In het voorbeeld hieronder is Ethereal de email transporter.
 
@@ -30,10 +30,10 @@ let transporter = nodemailer.createTransport({
     }
 })
 ```
-### Email Opties
+### Email Structuur
 Daarna maak je een object aan met daarin de email opties. Bijvoorbeeld **from** is de is de emailgebruiker waarvan de email moet komen. **to** is de emailgebruiker waar de email heen gestuurd moet worden. **subject** is het onderwerp van de mail. Daarna heb je **text** en **html** sommige emailservices ondersteunen geen HTML als progressive enhancement word de text apart een keer meegegeven als HTML niet beschikbaar is.
 ```js
-const mailOptions = {
+const emailStructure = {
    from: '"Fred Foo 👻" <foo@example.com>',
    to: "bar@example.com, baz@example.com",
    subject: "Hello ✔",
@@ -42,6 +42,11 @@ const mailOptions = {
 }
 ```
 
+### Verzend De Mail
+Als laatst verzend je de email structuur via de transporter.
+```js
+transporter.sendMail(emailStructure)
+```
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
 https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
