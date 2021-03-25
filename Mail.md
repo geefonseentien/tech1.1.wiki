@@ -42,7 +42,7 @@ const emailStructure = {
 }
 ```
 
-### Verzend de Email
+### Email Verzenden
 Als laatst verzend je de email structuur via de transporter.
 ```js
 transporter.sendMail(emailStructure)
