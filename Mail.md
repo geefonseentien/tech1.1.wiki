@@ -79,7 +79,7 @@ let transport = nodemailer.createTransport({
    }
 })            
 ```
-
+### Email Structuur
 ```js
 let mailOptions = {
    form: fromMail,
@@ -90,6 +90,7 @@ let mailOptions = {
 }
 ```
 
+### Email Verzenden
 ```js
 let result = await transport.sendMail(mailOptions)
 ```
