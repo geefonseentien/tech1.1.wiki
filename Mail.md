@@ -7,9 +7,8 @@ Voor Nodejs zijn er verschillende modules te downloaden waarmee je e-mails kan v
 <br>
 <br>
 <br>
-<br>
-<img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
 ## Wat Gebruiken Wij?
+<img src="http://nodemailer.com/nm_logo_200x136.png" width="100">
 Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde module is van allemaal. Met wel 1 miljoen downloads per week, veel informatie en erg gebruiksvriendelijk is dit de beste optie. 
 <br>
 <br>
