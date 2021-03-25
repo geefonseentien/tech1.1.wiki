@@ -47,6 +47,10 @@ Als laatst verzend je de email structuur via de transporter.
 ```js
 transporter.sendMail(emailStructure)
 ```
+
+## Hoe gebruiken wij Nodemailer?
+Voor de transporter gebruiken wij de google gmail API. (googleapis)
+
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
 https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
