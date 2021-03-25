@@ -63,7 +63,36 @@ const oAuth2Client = new google.auth.OAuth2(clientId, clientSecret, redirectUrl)
 
 oAuth2Client.setCredentials({refresh_token: refreshToken})
 ```
+### Transporter
+```js
+let accessToken = await oAuth2Client.getAccessToken()
 
+let transport = nodemailer.createTransport({
+   service: 'gmail',
+   auth: {
+      type: 'OAuth2',
+      user: 'JOUW_GMAIL_GEBRUIKER',
+      clientId: clientId,
+      clientSecret: clientSecret,
+      refreshToken: refreshToken,
+      accessToken: accessToken
+   }
+})            
+```
+
+```js
+let mailOptions = {
+   form: fromMail,
+   to: toMail,
+   subject: 'Hallo vanaf gmail',
+   text: personalMsg,
+   html: '<h1>' + personalMsg + '</h1>',
+}
+```
+
+```js
+let result = await transport.sendMail(mailOptions)
+```
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
 https://openbase.com/categories/js/best-nodejs-email-api-libraries?orderBy=RECOMMENDED&
