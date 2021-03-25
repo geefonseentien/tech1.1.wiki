@@ -30,6 +30,17 @@ let transporter = nodemailer.createTransport({
     }
 })
 ```
+### Email Opties
+Daarna maak je een object aan met daarin de email opties. Bijvoorbeeld *from* is de is de emailgebruiker waarvan de email moet komen. *to* is de emailgebruiker waar de email heen gestuurd moet worden. *subject* is het onderwerp van de mail. Daarna heb je *text* en *html* sommige emailservices ondersteunen geen HTML als progressive enhancement word de text apart een keer meegegeven als HTML niet beschikbaar is.
+```js
+const mailOptions = {
+   from: '"Fred Foo 👻" <foo@example.com>',
+   to: "bar@example.com, baz@example.com",
+   subject: "Hello ✔",
+   text: "Hello world?",
+   html: "<b>Hello world?</b>",
+}
+```
 
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
