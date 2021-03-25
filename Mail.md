@@ -49,7 +49,19 @@ transporter.sendMail(emailStructure)
 ```
 
 ## Hoe gebruiken wij Nodemailer?
-Voor de transporter gebruiken wij de google gmail API. [googleapis](https://www.npmjs.com/package/googleapis)
+Voor de transporter gebruiken wij de google gmail API. Hiervoor hebben wij een extra module nodig [googleapis](https://www.npmjs.com/package/googleapis).
+```js
+//google api keys en tokens
+const clientId = JOUW_GOOGLE_CLIENT_ID
+const clientSecret = JOUW_GOOGLE_CLIENT_SECRET
+const redirectUrl = https://developers.google.com/oauthplayground
+const refreshToken = JOUW_GOOGLE_REFRESH_TOKEN
+
+//oauth2 authenticatie
+const oAuth2Client = new google.auth.OAuth2(clientId, clientSecret, redirectUrl)
+
+oAuth2Client.setCredentials({refresh_token: refreshToken})
+```
 
 ## Bronnen
 **Openbase.** 10 Best Node.js Email API Libraries. (z.d.). Openbase.
