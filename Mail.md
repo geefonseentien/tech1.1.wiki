@@ -19,21 +19,17 @@ Voor dit project gebruiken wij Nodemailer omdat dit het de best gedocumenteerde 
 Hieronder is een voorbeeld te zien.
 
 ```js
-function outer() {
-
-var b = 10;
-
-   function inner() {
-        
-         var a = 20; 
-         console.log(a + b);
-    }
-   return inner;
-}
-
-var X = outer();
-
-X(); //Output: 30
+const transport = nodemailer.createTransport({
+   service: 'gmail',
+   auth: {
+      type: 'OAuth2',
+      user: 'supahkeil.dating@gmail.com',
+      clientId: clientId,
+      clientSecret: clientSecret,
+      refreshToken: refreshToken,
+      accessToken: accessToken
+   }
+})
 ```
 
 ## Bronnen
