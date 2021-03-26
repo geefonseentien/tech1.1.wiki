@@ -1,1 +1,1 @@
-Ik heb mij voor onze applicatie bezig gehouden met het inloggen aangezien mijn topic Sessions was. Bij de pagina [sessions](https://github.com/geefonseentien/tech1.1/wiki/Sessions) leg ik uit hoe ik het inloggen voor elkaar heb gekregen. 
+Ik heb mij voor onze applicatie bezig gehouden met het inloggen en uitloggen aangezien mijn topic Sessions was. Bij de pagina [sessions](https://github.com/geefonseentien/tech1.1/wiki/Sessions) leg ik uit hoe ik het inloggen en uitloggen voor elkaar heb gekregen. 
