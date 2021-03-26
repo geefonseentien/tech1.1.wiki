@@ -24,7 +24,7 @@ Er zijn verschillende keys die mee worden gegeven:
 - **resave:** als je resave op true zet dan dwing je af dat de sessie teruggezet zal worden naar de session opslag, ook als de sessie ongewijzigd blijft. Dit is bij onze applicatie niet nodig en daarom heb ik deze op false gezet.
 - **saveUnitialized:** wanneer saveUnitialized op false wordt gezet wordt voorkomen dat er lege session objecten in de session 'store' worden opgeslagen. Hiermee voorkom je dus dat er een hoop onnodige data wordt opgeslagen.
 - **cookie:**  bij elke sessie hoort een cookie-object die voor elke gebruiker uniek is.
-   - originalmaxAge: 
+   - originalmaxAge: met originalmaxAge zet je de lifetime van een sessie op een bepaalde tijd.
    - samesite: met samesite: true zorg je ervoor dat de reikwijdte van een cookie alleen aan verzoeken toegevoegd wordt die plaatsvinden op dezelfde site.
    - secure: secure kan je alleen op true zetten wanneer je een https website hebt. Wij hebben dat niet en daarom staat secure op false.
 
