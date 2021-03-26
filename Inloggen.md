@@ -1,0 +1,1 @@
+Ik heb mij voor onze applicatie bezig gehouden met het inloggen aangezien mijn topic Sessions was. Bij de pagina sessions leg ik uit hoe ik het inloggen voor elkaar heb gekregen. 
