@@ -28,6 +28,7 @@ Er zijn verschillende keys die mee worden gegeven:
    - samesite: met samesite: true zorg je ervoor dat de reikwijdte van een cookie alleen aan verzoeken toegevoegd wordt die plaatsvinden op dezelfde site.
    - secure: secure kan je alleen op true zetten wanneer je een https website hebt. Wij hebben dat niet en daarom staat secure op false.
 
+Er gaat nu gekeken worden of er al een **req.session.userID** is aangemaakt, oftewel of de gebruiker al is ingelogd of niet. Wanneer de gebruiker nog niet is ingelogd dan wordt de gebruiker geredirect naar de login pagina. Wanneer de gebruiker wel al is ingelogd, wordt de gebruiker geredirect naar de dashboard pagina.
 ```js
 const redirectToLogin = (req, res, next) => {
     if(!req.session.userID) {
@@ -45,10 +46,60 @@ const redirectToLike = (req, res, next) => {
     }
 }
 ```
+Als de gebruiker nog niet is ingelogd dan wordt deze naar de login pagina verwezen en zal er eerst ingelogd moeten worden. 
+De gebruiker vult het emailadres en wachtwoord in en klikt dan op inloggen.
+```js
+router.post('/login', urlencodedParser, async (req, res) => {
+    const db = client.db(dbName)
+    let emailadres = req.body.email
+    let passwordPost = req.body.password
+    if (emailadres && passwordPost) {
+        try {
+            const user = await db.collection('users').findOne({
+                email: emailadres
+            }, async (err, user) => {
+                if (!user) {
+                    console.log('Geen gebruiker gevonden')
+                    res.send({ errorMsg: 'Geen user gevonden' })
+                } else {
+                    await bcrypt.compare(passwordPost, user.password, (err, result) => {
+                        if (result) {
+                            console.log('gebruiker is ingelogd')
+                            req.session.userID = user.userID
+                            return res.redirect('/dashboard')
+                          } else {
+                            console.log('wachtwoord klopt niet')
+                            res.send({ errorMsg: 'User gevonden maar wachtwoord incorrect' })
+                          }
+                    })
+                }
+            })
+        } catch (error) {
+            console.log(error)
+        }
+    }
+})
+```
+Wanneer er een emailadres en wachtwoord ingevuld is, wordt als eerst gekeken of het emailadres dat ingevuld is ook in de database voorkomt. Wanneer dit niet het geval is, wordt de errorMessage: 'geen gebruiker gevonden' naar de gebruiker gestuurd. Wanneer het emailadres wel in de database voorkomt, wordt er gekeken of het opgegeven wachtwoord hetzelfde is als het wachtwoord uit de database. Wanneer deze overeen komen, wordt er een req.session.userID aangemaakt. En de gebruiker wordt dan geredirect naar de dashboard pagina en kan beginnen met het liken van mensen. Als het wachtwoord niet overeen komt, wordt er weer een errorMessage naar de gebruiker gestuurd.
+
+Dan gaan we kijken naar het uitloggen:
+
+```js
+router.post('/logout', async (req, res) => {
+    req.session.destroy(error => {
+        if (error) {
+            return res.redirect('/dashboard')
+        }
+        res.clearCookie(process.env.SESSION_NAME)
+        res.redirect('/')
+    })
+})
+``` 
+Wanneer de gebruiker op de knop uitloggen klikt, wordt de session destroyed en met res.clearCookie() wordt de cookie gewist. Daarna wordt de gebruiker weer naar de homepagina gestuurd.
 
 **Bronnen:**
-* https://codeforgeek.com/manage-session-using-node-js-express-4/
-* https://github.com/expressjs/session
-* https://stormpath.com/blog/everything-you-ever-wanted-to-know-about-node-dot-js-sessions
-* https://martinfowler.com/articles/session-secret.html
-* https://expressjs.com/en/resources/middleware/session.html
+* S. (2020, 10 oktober). How to Manage Session using Node.js and Express - Codeforgeek. Geraadpleegd van https://codeforgeek.com/manage-session-using-node-js-express-4/
+* Expressjs/session. (z.d.). Geraadpleegd van https://github.com/expressjs/session
+* Jensen, B. (2016, 1 november). All You Ever Wanted to Know About Node.js Sessions| Stormpath. Geraadpleegd van https://stormpath.com/blog/everything-you-ever-wanted-to-know-about-node-dot-js-sessions
+* Singleton, J. (2017, 3 april). One Line of Code that Compromises Your Server. Geraadpleegd van https://martinfowler.com/articles/session-secret.html
+* Express. (z.d.). Express session middleware. Geraadpleegd van https://expressjs.com/en/resources/middleware/session.html
