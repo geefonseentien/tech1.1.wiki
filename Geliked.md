@@ -1,0 +1,1 @@
+Op de pagina geliked krijgt de gebruiker een lijst te zien met mensen die hij/zij geliked heeft.
