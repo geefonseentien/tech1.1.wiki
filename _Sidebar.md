@@ -23,5 +23,5 @@
 
 ## Lotte
 
-- [Inloggen](https://github.com/geefonseentien/tech1.1/wiki/Inloggen)
+- [Inloggen/Uitloggen](https://github.com/geefonseentien/tech1.1/wiki/Inloggen)
 - [Sessions](https://github.com/geefonseentien/tech1.1/wiki/Sessions)
