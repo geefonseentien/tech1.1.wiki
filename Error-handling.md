@@ -1,1 +1,1 @@
-Authentication
+Om het inloggen. en het registreren zo soepel mogelijk te laten verlopen is het wenselijk dat als er wat mis gaat je dit op een normale wijze kunt zien in plaats van een error met veel code.
