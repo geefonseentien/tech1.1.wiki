@@ -11,7 +11,7 @@
 
 ## Christiaan
 
-- [Mailing](https://github.com/geefonseentien/tech1.1/wiki/Mail)
+- [Mailing](https://github.com/geefonseentien/tech1.1/wiki/NodeJS-Mailing)
 
 ## Zara
 
