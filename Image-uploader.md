@@ -54,3 +54,5 @@ Tijdens het updaten voegen we dit toe in de `const userInfo` zodat we vanuit de 
 In de HTML voegen we de volgende regels toe. Uiteraard vergeten we niet `enctype="multipart/form-data"` toe te voegen aan het form, zo kunnen we ook files meesturen.
 
 ## Bronnen
+
+npm: multer. (2019, 16 juli). Npm. https://www.npmjs.com/package/multer
