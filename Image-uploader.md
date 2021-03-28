@@ -51,7 +51,7 @@ Tijdens het updaten voegen we dit toe in de `const userInfo` zodat we vanuit de 
 <input type="file" name="picture" accept="image/*" />
 ```
 
-In de HTML voegen we de volgende regels toe. Uiteraard vergeten we niet `enctype="multipart/form-data"` toe te voegen aan het form, zo kunnen we ook files meesturen.
+In de HTML voegen we de volgende regels toe. Uiteraard vergeten we niet `enctype="multipart/form-data"` toe te voegen aan het formulier, zo kunnen we ook files meesturen.
 
 ## Bronnen
 
