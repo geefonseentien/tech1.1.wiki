@@ -43,3 +43,7 @@ Wat er hier gebeurt is het volgende: uit de database wordt de gebruiker gezocht 
         </section>
     </main>
 ```
+
+**Bronnen:**
+- mongoDB. (z.d.). Db.collection.aggregate() — MongoDB Manual. Geraadpleegd van https://docs.mongodb.com/manual/reference/method/db.collection.aggregate/
+- mongoDB. (z.d.-a). $match (aggregation) — MongoDB Manual. Geraadpleegd van https://docs.mongodb.com/manual/reference/operator/aggregation/match/
