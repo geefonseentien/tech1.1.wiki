@@ -63,7 +63,7 @@ router.post('/like', urlencodedParser, (req, res) => {
     res.redirect('/dashboard')
 })
 ```
-De userID van de gebruiker die geliked wordt, wordt meegestuurd met het formulier en opgeslagen in liked. Dan wordt de userID toegevoegd aan de liked van de gebruiker die is ingelogd. Dit gebeurt met een $push en niet met een $set. Met een $set zou de userID namelijk steeds overschreven worden op het moment dat er iemand geliked werd. Met $push wordt het niet overschreden, maar wordt het eraan toegevoegd. En zo krijg je dus in liked, in de database bij de gebruiker die is ingelogd, een array met de userID's van de mensen die geliked zijn. Dit laatste deel van de code heb ik samen met Christiaan en deels met Sam en Zara werkend gekregen.
+De userID van de gebruiker die geliked wordt, wordt meegestuurd met het formulier en opgeslagen in liked. Dan wordt de userID toegevoegd aan de liked van de gebruiker die is ingelogd. Dit gebeurt met een $push en niet met een $set. Met een $set zou de userID namelijk steeds overschreven worden op het moment dat er iemand geliked werd. Met $push wordt het niet overschreden, maar wordt het eraan toegevoegd. En zo krijg je dus in liked, in de database bij de gebruiker die is ingelogd, een array met de userID's van de mensen die geliked zijn. Dit laatste deel van de code heb ik samen met Christiaan werkende gekregen.
 
 **Bronnen:**
 - mongoDB. (z.d.-b). $push — MongoDB Manual. Geraadpleegd van https://docs.mongodb.com/manual/reference/operator/update/push/
