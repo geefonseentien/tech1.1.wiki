@@ -26,3 +26,5 @@ Hieronder zie je de code die er voor zorgt dat de hash word toegepast wanneer er
 ## Bronnen
 
 codota. (2019, 18 maart). Codota. codota.com. https://www.codota.com/code/javascript/modules/bcryptjs
+
+NPM. (z.d.). npm: bcrypt. https://www.npmjs.com/package/bcrypt
