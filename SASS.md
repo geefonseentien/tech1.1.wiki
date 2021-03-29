@@ -91,6 +91,8 @@ Sommige browsers ondersteunen bijvoorbeeld geen flexbox, dus wanneer je `display
 ![](https://i.imgur.com/m32KA4e.png)
 ![](https://i.imgur.com/DifVyvF.png)
 
+
+
 ## Toepassing SASS
 
 Voor het project heb ik als eerst de extensie SASS geïnstalleerd in Visual Studio Code. Vervolgens heb ik een run script aangemaakt in het `package.json` bestand. Wanneer dit script in de terminal gerund wordt, wordt de SASS automatisch omgezet in CSS en kan je de veranderingen ook zien. 
