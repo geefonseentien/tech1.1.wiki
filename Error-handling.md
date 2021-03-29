@@ -1,6 +1,6 @@
 Om het inloggen en het registreren zo soepel mogelijk te laten verlopen is het wenselijk dat als er wat mis gaat je dit op een normale wijze kunt zien in plaats van een error met veel code. Daarom heb ik ook nog een derde topic gekozen, error handling.
 
-Hier komt niet per se een NPM-package bij kijken, er zijn packages die wat meer opties geven maar daar heb ik uiteindelijk niet voor gekozen omdat het niet echt nodig bleek te zijn.
+Hier komt niet per se een NPM-package bij kijken, er zijn packages die wat meer opties geven maar daar heb ik uiteindelijk niet voor gekozen omdat het niet echt nodig bleek te zijn. Zo heeft passport een aantal opties die je mogelijkheden geven zoals flash messages. Deze heb ik zo goed mogelijk proberen na te maken zonder passport.
 
 Het ging dan ook vooral om, wat als dit e-mailadres bestaat? Wat als het wachtwoord niet lang genoeg is, wat laat ik dan zien? Hieronder heb ik een aantal features neergezet die ik heb gemaakt om duidelijkheid te geven aan de gebruiker dat er iets mis is.
 
@@ -69,3 +69,9 @@ if (!user) {
    return res.render('pages/login', { err_msg: err_msg } )
 }
 ```
+
+## Bronnen
+
+nodejs.dev. (z.d.). Error handling in Node.js. Geraadpleegd op 29 maart 2021, van https://nodejs.dev/learn/error-handling-in-nodejs
+
+npm: express-flash-message. (2021, 25 maart). Npm. https://www.npmjs.com/package/express-flash-message
