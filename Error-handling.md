@@ -75,3 +75,7 @@ if (!user) {
 nodejs.dev. (z.d.). Error handling in Node.js. Geraadpleegd op 29 maart 2021, van https://nodejs.dev/learn/error-handling-in-nodejs
 
 npm: express-flash-message. (2021, 25 maart). Npm. https://www.npmjs.com/package/express-flash-message
+
+developer.mozilla. (z.d.). try...catch - JavaScript | MDN. Developer.Mozilla.Org. Geraadpleegd op 29 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+
+JavaScript : Password validation. (2020, 26 februari). w3resource. https://www.w3resource.com/javascript/form/password-validation.php
