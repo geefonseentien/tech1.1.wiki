@@ -67,3 +67,4 @@ De userID van de gebruiker die geliked wordt, wordt meegestuurd met het formulie
 
 **Bronnen:**
 - mongoDB. (z.d.-b). $push — MongoDB Manual. Geraadpleegd van https://docs.mongodb.com/manual/reference/operator/update/push/
+- mongoDB. (z.d.-c). $set — MongoDB Manual. Geraadpleegd van https://docs.mongodb.com/manual/reference/operator/update/set/
